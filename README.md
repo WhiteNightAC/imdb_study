@@ -56,23 +56,32 @@ distil_bert trainer与distil_bert native 的kaggle score如下
 ## 八、roberta
 roberta kaggle score 如下
 RoBERTa | 0.98360 |
+## 九、modernbert_unsloth
+kaggle score：0.98943
+## 十、bert_rdrop
+kaggle score：0.97822
+## 十一、bert_scl_trainer
+kaggle score：0.97584
 ## 数据汇总
-| 排名 | 模型 | 得分 |
-| ---: | --- | ---: |
-| 1 | RoBERTa Trainer | 0.98360 |
-| 2 | bert trainer | 0.97541 |
-| 3 | bert native | 0.97339 |
-| 4 | distil_bert trainer | 0.97099 |
-| 5 | distil_bert native | 0.96989 |
-| 6 | CNN | 0.96532 |
-| 7 | Attention + LSTM | 0.96308 |
-| 8 | GRU | 0.96128 |
-| 9 | Capsule + LSTM | 0.95790 |
-| 10 | Transformer | 0.95691 |
-| 11 |bert_scratch  | 0.94703 |
-| 12 | CNN + LSTM | 0.93863 |
-| 13 | LSTM | 0.93578 |
-| 14 | Random Forest | 0.84248 |
-| 15 | 平均词向量 + Random Forest | 0.83316 |
-| 16 | 聚类 + Random Forest | 0.78620 |
+| 排名 | 模型                       | 得分    |
+| :--- | :------------------------- | :------ |
+| 1    | modernbert_unsloth         | 0.98943 |
+| 2    | RoBERTa Trainer            | 0.98360 |
+| 3    | bert_rdrop                 | 0.97822 |
+| 4    | bert_scl_trainer           | 0.97584 |
+| 5    | bert trainer               | 0.97541 |
+| 6    | bert native                | 0.97339 |
+| 7    | distil_bert trainer        | 0.97099 |
+| 8    | distil_bert native         | 0.96989 |
+| 9    | CNN                        | 0.96532 |
+| 10   | Attention + LSTM           | 0.96308 |
+| 11   | GRU                        | 0.96128 |
+| 12   | Capsule + LSTM             | 0.95790 |
+| 13   | Transformer                | 0.95691 |
+| 14   | bert_scratch               | 0.94703 |
+| 15   | CNN + LSTM                 | 0.93863 |
+| 16   | LSTM                       | 0.93578 |
+| 17   | Random Forest              | 0.84248 |
+| 18   | 平均词向量 + Random Forest | 0.83316 |
+| 19   | 聚类 + Random Forest       | 0.78620 |
 
